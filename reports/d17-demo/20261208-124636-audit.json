@@ -1,0 +1,575 @@
+{
+  "meta": {
+    "generated_at": "2026-12-08 12:46:41 KST",
+    "version": "1.1.0",
+    "browser": "159.0.8154.6",
+    "python": "3.12.16",
+    "platform": "Linux-6.12.118-guest-1.2-x86_64-with-glibc2.41",
+    "viewports": {
+      "desktop": [
+        1920,
+        1080
+      ],
+      "mobile": [
+        390,
+        844
+      ]
+    },
+    "json_path": "reports/d17-demo/20261208-124636-audit.json",
+    "md_path": "reports/d17-demo/20261208-124636-audit.md",
+    "reference": "references/design-17-sites.md"
+  },
+  "sites": [
+    {
+      "url": "http://127.0.0.1:8146/index.html?demo=1",
+      "label": "127.0.0.1:8146",
+      "desktop": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080,
+          "kind": "desktop"
+        },
+        "url": "http://127.0.0.1:8146/index.html?demo=1",
+        "label": "127.0.0.1:8146",
+        "status": 200,
+        "navError": null,
+        "metrics": {
+          "doc": {
+            "title": "Redline — 개인정보 처리방침 신·구 대조표",
+            "lang": "ko",
+            "url": "http://127.0.0.1:8146/index.html?demo=1",
+            "readyState": "complete",
+            "bodyHeight": 7721,
+            "pageHeight": 7721
+          },
+          "overflow": {
+            "px": 0,
+            "viewportW": 1920,
+            "scrollW": 1920,
+            "offenders": []
+          },
+          "type": {
+            "bodySize": 15.2,
+            "bodySamples": 61,
+            "rootSize": 16,
+            "h1Size": 64,
+            "ratio": 4.21,
+            "h1Count": 1,
+            "h2Count": 5,
+            "h3Count": 21,
+            "h2Size": 34,
+            "h3Size": 17.5,
+            "h1Text": "두 판을 겹쳐,바뀐 문장만 남깁니다",
+            "h1Texts": [
+              "두 판을 겹쳐,바뀐 문장만 남깁니다"
+            ],
+            "h2Text": "개정 전과 개정 후를 나란히",
+            "h3Text": "개정 전",
+            "fontFamilies": [
+              "Noto Sans KR",
+              "system-ui",
+              "JetBrains Mono",
+              "Noto Serif CJK KR",
+              "Arial"
+            ],
+            "fontFamilyCount": 5
+          },
+          "footer": {
+            "found": true,
+            "height": 262,
+            "links": 5,
+            "hasCopyright": true,
+            "hasSource": true,
+            "text": "Redline 개인정보 처리방침 신·구 대조표 생성기. 조문 정렬·문장 대조·법정 기재사항 점검을 브라우저 안에서 수행합니다. 자동 대조 결과는 최종 문구 검토를 대신하지 않습니다. GitHub 저장소 사용 안내 MIT 라이선스 점검 기준 만든 사람 © 2026 송창기 · MIT License · 개인정보 처리 없음(no server) 버전 v1.0.0 · 외부 CDN 0 · 정적 페이지",
+            "tag": "footer"
+          },
+          "motion": {
+            "scanned": 729,
+            "transitioned": 18,
+            "animatedEls": 0,
+            "infiniteAnimations": 0,
+            "layoutTransitionCount": 0,
+            "longTransitionCount": 0,
+            "layoutTransitions": [],
+            "longTransitions": [],
+            "runningAnimations": 0,
+            "totalAnimations": 0
+          },
+          "touch": {
+            "total": 30,
+            "compliant": 30,
+            "hardCount": 0,
+            "softCount": 0,
+            "hard": [],
+            "soft": []
+          },
+          "contrast": {
+            "checked": 224,
+            "pass": 224,
+            "fail": 0,
+            "unknown": 0,
+            "worst": []
+          },
+          "hero": {
+            "h1InViewport": false,
+            "ctaInViewport": 0,
+            "ctaTexts": [],
+            "linksInViewport": 8
+          },
+          "depth": {
+            "bodyBgImage": true,
+            "layeredSections": 14,
+            "shadowCards": 1,
+            "gradientCount": 15,
+            "paperSignal": true
+          },
+          "icons": {
+            "svgCount": 2,
+            "strokeWidths": [
+              "2",
+              "1.8"
+            ]
+          },
+          "metaSeo": {
+            "icons": [
+              {
+                "rel": "icon",
+                "href": "assets/favicon.svg",
+                "type": "image/svg+xml",
+                "sizes": ""
+              },
+              {
+                "rel": "icon",
+                "href": "assets/favicon-32.png",
+                "type": "image/png",
+                "sizes": "32x32"
+              },
+              {
+                "rel": "apple-touch-icon",
+                "href": "assets/apple-touch-icon.png",
+                "type": "",
+                "sizes": ""
+              }
+            ],
+            "iconDoublePrefix": 0,
+            "iconDataEmpty": 0,
+            "ogImage": "https://changgi.github.io/privacy-policy-redline/og.png",
+            "ogUrl": "https://changgi.github.io/privacy-policy-redline/",
+            "ogImageWidth": "1200",
+            "ogImageHeight": "630",
+            "ogTitle": "개인정보 처리방침 신·구 대조표 — 두 판을 겹쳐 바뀐 문장만",
+            "twitterCard": "summary_large_image",
+            "twitterImage": "https://changgi.github.io/privacy-policy-redline/og.png",
+            "canonical": "https://changgi.github.io/privacy-policy-redline/",
+            "canonicalCount": 1,
+            "themeColor": "#fbf8f1"
+          },
+          "clipGuard": {
+            "html": "clip",
+            "body": "clip"
+          },
+          "tokens": {
+            "cssCustomProperties": 22
+          },
+          "sections": {
+            "sectionCount": 6,
+            "navCount": 2
+          }
+        },
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failedRequests": [],
+        "warnings": [],
+        "css": {
+          "reducedMotionQuery": true,
+          "hasWillChange": false,
+          "blockedSheets": 0,
+          "bytes": 26197,
+          "keyframes": 0,
+          "customProperties": 29
+        },
+        "motionProbe": {
+          "normal": {
+            "animated": 0,
+            "transitions": 18,
+            "running": 0
+          },
+          "reduce": {
+            "animated": 0,
+            "transitions": 0,
+            "running": 0
+          }
+        },
+        "overflowTrace": {
+          "max": 0,
+          "at": 0,
+          "final": 0,
+          "samples": 95
+        },
+        "faviconIco": null,
+        "hydration": {
+          "mismatch": false,
+          "samples": []
+        },
+        "screenshot": null,
+        "durationMs": 1877
+      },
+      "mobile": {
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "kind": "mobile"
+        },
+        "url": "http://127.0.0.1:8146/index.html?demo=1",
+        "label": "127.0.0.1:8146",
+        "status": 200,
+        "navError": null,
+        "metrics": {
+          "doc": {
+            "title": "Redline — 개인정보 처리방침 신·구 대조표",
+            "lang": "ko",
+            "url": "http://127.0.0.1:8146/index.html?demo=1",
+            "readyState": "complete",
+            "bodyHeight": 13929,
+            "pageHeight": 13929
+          },
+          "overflow": {
+            "px": 0,
+            "viewportW": 390,
+            "scrollW": 390,
+            "offenders": []
+          },
+          "type": {
+            "bodySize": 15.2,
+            "bodySamples": 61,
+            "rootSize": 16,
+            "h1Size": 40,
+            "ratio": 2.63,
+            "h1Count": 1,
+            "h2Count": 5,
+            "h3Count": 21,
+            "h2Size": 26,
+            "h3Size": 17.5,
+            "h1Text": "두 판을 겹쳐,바뀐 문장만 남깁니다",
+            "h1Texts": [
+              "두 판을 겹쳐,바뀐 문장만 남깁니다"
+            ],
+            "h2Text": "개정 전과 개정 후를 나란히",
+            "h3Text": "개정 전",
+            "fontFamilies": [
+              "Noto Sans KR",
+              "system-ui",
+              "JetBrains Mono",
+              "Noto Serif CJK KR",
+              "Arial"
+            ],
+            "fontFamilyCount": 5
+          },
+          "footer": {
+            "found": true,
+            "height": 416,
+            "links": 5,
+            "hasCopyright": true,
+            "hasSource": true,
+            "text": "Redline 개인정보 처리방침 신·구 대조표 생성기. 조문 정렬·문장 대조·법정 기재사항 점검을 브라우저 안에서 수행합니다. 자동 대조 결과는 최종 문구 검토를 대신하지 않습니다. GitHub 저장소 사용 안내 MIT 라이선스 점검 기준 만든 사람 © 2026 송창기 · MIT License · 개인정보 처리 없음(no server) 버전 v1.0.0 · 외부 CDN 0 · 정적 페이지",
+            "tag": "footer"
+          },
+          "motion": {
+            "scanned": 729,
+            "transitioned": 18,
+            "animatedEls": 0,
+            "infiniteAnimations": 0,
+            "layoutTransitionCount": 0,
+            "longTransitionCount": 0,
+            "layoutTransitions": [],
+            "longTransitions": [],
+            "runningAnimations": 0,
+            "totalAnimations": 0
+          },
+          "touch": {
+            "total": 27,
+            "compliant": 27,
+            "hardCount": 0,
+            "softCount": 0,
+            "hard": [],
+            "soft": []
+          },
+          "contrast": {
+            "checked": 221,
+            "pass": 221,
+            "fail": 0,
+            "unknown": 0,
+            "worst": []
+          },
+          "hero": {
+            "h1InViewport": false,
+            "ctaInViewport": 0,
+            "ctaTexts": [],
+            "linksInViewport": 3
+          },
+          "depth": {
+            "bodyBgImage": true,
+            "layeredSections": 14,
+            "shadowCards": 1,
+            "gradientCount": 15,
+            "paperSignal": true
+          },
+          "icons": {
+            "svgCount": 2,
+            "strokeWidths": [
+              "2",
+              "1.8"
+            ]
+          },
+          "metaSeo": {
+            "icons": [
+              {
+                "rel": "icon",
+                "href": "assets/favicon.svg",
+                "type": "image/svg+xml",
+                "sizes": ""
+              },
+              {
+                "rel": "icon",
+                "href": "assets/favicon-32.png",
+                "type": "image/png",
+                "sizes": "32x32"
+              },
+              {
+                "rel": "apple-touch-icon",
+                "href": "assets/apple-touch-icon.png",
+                "type": "",
+                "sizes": ""
+              }
+            ],
+            "iconDoublePrefix": 0,
+            "iconDataEmpty": 0,
+            "ogImage": "https://changgi.github.io/privacy-policy-redline/og.png",
+            "ogUrl": "https://changgi.github.io/privacy-policy-redline/",
+            "ogImageWidth": "1200",
+            "ogImageHeight": "630",
+            "ogTitle": "개인정보 처리방침 신·구 대조표 — 두 판을 겹쳐 바뀐 문장만",
+            "twitterCard": "summary_large_image",
+            "twitterImage": "https://changgi.github.io/privacy-policy-redline/og.png",
+            "canonical": "https://changgi.github.io/privacy-policy-redline/",
+            "canonicalCount": 1,
+            "themeColor": "#fbf8f1"
+          },
+          "clipGuard": {
+            "html": "clip",
+            "body": "clip"
+          },
+          "tokens": {
+            "cssCustomProperties": 22
+          },
+          "sections": {
+            "sectionCount": 6,
+            "navCount": 2
+          }
+        },
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failedRequests": [],
+        "warnings": [],
+        "css": {
+          "reducedMotionQuery": true,
+          "hasWillChange": false,
+          "blockedSheets": 0,
+          "bytes": 26197,
+          "keyframes": 0,
+          "customProperties": 29
+        },
+        "motionProbe": {
+          "normal": {
+            "animated": 0,
+            "transitions": 18,
+            "running": 0
+          },
+          "reduce": {
+            "animated": 0,
+            "transitions": 0,
+            "running": 0
+          }
+        },
+        "overflowTrace": {
+          "max": 0,
+          "at": 0,
+          "final": 0,
+          "samples": 124
+        },
+        "faviconIco": null,
+        "hydration": {
+          "mismatch": false,
+          "samples": []
+        },
+        "screenshot": null,
+        "durationMs": 2333
+      },
+      "scored": {
+        "criteria": [
+          {
+            "key": "overflow",
+            "name": "① 가로 넘침 0",
+            "ref": "Mobbin / BeUI",
+            "max": 20,
+            "score": 20,
+            "status": "pass",
+            "summary": "넘침 0px (390) · 넘침 0px (1920)",
+            "evidence": [
+              "1920px — 스크롤 폭 1920px / 뷰포트 1920px · 넘침 0px",
+              "390px — 스크롤 폭 390px / 뷰포트 390px · 넘침 0px"
+            ]
+          },
+          {
+            "key": "errors",
+            "name": "② 콘솔·페이지 오류 0",
+            "ref": "안정성",
+            "max": 15,
+            "score": 15.0,
+            "status": "pass",
+            "summary": "오류 0건 (1920 0 · 390 0)",
+            "evidence": [
+              "콘솔 오류 0 · 페이지 예외 0"
+            ]
+          },
+          {
+            "key": "type",
+            "name": "③ 타이포 위계",
+            "ref": "Font in Logo / Recent Design",
+            "max": 15,
+            "score": 15.0,
+            "status": "pass",
+            "summary": "H1/본문 4.21:1 · H1 1개",
+            "evidence": [
+              "본문 15.2px · H1 64px → 비율 **4.21:1** (기준 1.6:1)",
+              "H1 1개 · H2 5개 · H3 21개",
+              "크기: H1 64.0px / H2 34.0px / H3 17.5px",
+              "H1 문구: “두 판을 겹쳐,바뀐 문장만 남깁니다”",
+              "폰트 계열 5종 사용: Noto Sans KR, system-ui, JetBrains Mono, Noto Serif CJK KR, Arial"
+            ]
+          },
+          {
+            "key": "footer",
+            "name": "④ 푸터 구조",
+            "ref": "Footer Design",
+            "max": 15,
+            "score": 15.0,
+            "status": "pass",
+            "summary": "푸터 있음 · 링크 5개",
+            "evidence": [
+              "푸터 발견 (`footer`, 높이 262px)",
+              "링크 5개 · 저작권 표기 있음 · 출처/버전/약관 있음",
+              "문구: “Redline 개인정보 처리방침 신·구 대조표 생성기. 조문 정렬·문장 대조·법정 기재사항 점검을 브라우저 안에서 수행합니다. 자동 대조 결과는 최종 문구 검토를 대신하지 않습니다. GitHub 저장소 사용 안내 MIT 라이선스 점검 기준 만든 사람 © 2026 송창기 · MIT Lic”"
+            ]
+          },
+          {
+            "key": "motion",
+            "name": "⑤ 60fps·reduced-motion",
+            "ref": "60FPS / Motion in Design",
+            "max": 15,
+            "score": 15.0,
+            "status": "pass",
+            "summary": "reduced-motion 대응 · 레이아웃 트랜지션 0개",
+            "evidence": [
+              "`prefers-reduced-motion` CSS 있음 · 기능 반응 확인 (애니메이션 18개 → 0개)",
+              "레이아웃 속성 트랜지션 0개 (width·height·top·left 등 → GPU 비친화)",
+              "0.3초 초과 트랜지션 0개 · 정의된 @keyframes 0개"
+            ]
+          },
+          {
+            "key": "touch",
+            "name": "⑥ 터치 타겟",
+            "ref": "BeUI / Mobbin",
+            "max": 10,
+            "score": 10.0,
+            "status": "pass",
+            "summary": "44px 충족률 100.0% (27개)",
+            "evidence": [
+              "390px 상호작용 요소 27개 중 44px 미만 0개 (작은 타겟 0개 · 24~43px 0개) → 충족률 100.0%"
+            ]
+          },
+          {
+            "key": "contrast",
+            "name": "⑦ 명도 대비",
+            "ref": "WCAG AA",
+            "max": 10,
+            "score": 10.0,
+            "status": "pass",
+            "summary": "통과율 100.0% (224/224)",
+            "evidence": [
+              "검사 224개 · 통과 224개 (100.0%) · 미달 0개 · 판정불가(배경 이미지) 0개"
+            ]
+          }
+        ],
+        "total": 100.0,
+        "grade": "A+",
+        "measured": true,
+        "max": 100,
+        "summary": {
+          "title": "Redline — 개인정보 처리방침 신·구 대조표",
+          "status": 200,
+          "desktop": {
+            "overflowPx": 0,
+            "errors": 0,
+            "h1": "두 판을 겹쳐,바뀐 문장만 남깁니다",
+            "bodyHeight": 7721,
+            "durationMs": 1877
+          },
+          "mobile": {
+            "overflowPx": 0,
+            "errors": 0,
+            "touchTotal": 27,
+            "durationMs": 2333
+          }
+        }
+      },
+      "gate": {
+        "checks": [
+          {
+            "key": "favicon",
+            "status": "pass",
+            "evidence": [
+              "icon `icon` href `assets/favicon.svg`",
+              "icon `icon` href `assets/favicon-32.png`",
+              "icon `apple-touch-icon` href `assets/apple-touch-icon.png`"
+            ]
+          },
+          {
+            "key": "share_card",
+            "status": "pass",
+            "evidence": [
+              "og:image `https://changgi.github.io/privacy-policy-redline/og.png` · og:image:width×height 1200×630",
+              "og:url `https://changgi.github.io/privacy-policy-redline/` · canonical `https://changgi.github.io/privacy-policy-redline/` · twitter:card `summary_large_image`"
+            ]
+          },
+          {
+            "key": "hydration",
+            "status": "pass",
+            "evidence": [
+              "콘솔 오류 0 · 페이지 예외 0 · 하이드레이션 신호 없음"
+            ]
+          },
+          {
+            "key": "mobile_width",
+            "status": "pass",
+            "evidence": [
+              "로딩 중 최대 넘침 0px (t=0ms, 샘플 124) · settle 후 0px",
+              "`overflow-x` html=clip · body=clip"
+            ]
+          }
+        ],
+        "failed": 0,
+        "warned": 0,
+        "passed": 4,
+        "ok": true
+      },
+      "actions": [
+        {
+          "priority": "P1",
+          "title": "히어로에 H1 + CTA 1개 이상 배치 (Landdding)",
+          "detail": "첫 화면(1080px) 안에 H1과 주 CTA(‘바로 체험하기’ 등)를 함께 두고, 부제는 1~2줄로 제한."
+        }
+      ]
+    }
+  ]
+}
