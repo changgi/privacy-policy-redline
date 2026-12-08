@@ -1,0 +1,17 @@
+{
+  "name": "privacy-policy-redline",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "개인정보 처리방침 신·구 대조표 생성기 — 조문 정렬·문장 대조·법정 기재사항 점검",
+  "license": "MIT",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "e2e": "python3 scripts/e2e_check.py",
+    "check": "python3 harness/check.py"
+  },
+  "devDependencies": {
+    "vitest": "^2.1.9"
+  }
+}

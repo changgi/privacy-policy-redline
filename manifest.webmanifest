@@ -1,0 +1,16 @@
+{
+  "name": "Redline — 개인정보 처리방침 신·구 대조표",
+  "short_name": "Redline",
+  "description": "개정 전·후 개인정보 처리방침을 조문·문장 단위로 대조해 신·구 대조표를 만듭니다.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf8f1",
+  "theme_color": "#fbf8f1",
+  "lang": "ko",
+  "icons": [
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "assets/favicon-32.png", "sizes": "32x32", "type": "image/png" }
+  ]
+}
