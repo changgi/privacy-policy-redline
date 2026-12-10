@@ -1,0 +1,65 @@
+Hanbit City Records Office — Privacy Policy (v1.0 · in force 1 March 2025)
+
+Hanbit City Records Office (the "Office") establishes and publishes this privacy policy under the Personal Information Protection Act so that it protects the personal data of users and deals promptly with complaints about it.
+
+Article 1 — Purpose
+This policy sets out how and in what order the Office processes personal data in providing its record reading, training and material lending services.
+
+Article 2 — Purpose of processing
+The Office processes personal data for the purposes below. Data processed is not used for any other purpose, and where the purpose changes, separate consent is obtained.
+① Receiving record reading applications and verifying identity
+② Running training courses and managing completion
+③ Managing material lending and returns, and overdue notices
+④ Answering civil complaints and grievances
+
+Article 3 — Items of personal data processed
+① For a reading application the Office collects name, date of birth, mobile number and a copy of an identity document.
+② For a training application it collects name, organisation, position and e-mail address.
+③ Access logs, access IPs and browser information may be generated and collected automatically while the service is used.
+
+Article 4 — Processing and retention period
+① The Office processes and retains personal data within the period required by law or consented to when it is collected.
+② Reading application records are kept for 3 years from the date of receipt and destroyed without delay once that period has passed.
+③ Training completion records are kept for 5 years.
+
+Article 5 — Provision to third parties
+As a rule the Office does not provide personal data to third parties, except in any of the following cases.
+① Where the data subject has given prior consent
+② Where provision is required by a special provision of law
+
+Article 6 — Outsourcing of processing
+The Office outsources the processing work below in order to provide its services smoothly.
+① Processor: Hanbit Information Systems Co. / Work: operation and maintenance of the records management system
+② Processor: Nuris Co. / Work: running the training application website
+When it concludes an outsourcing contract the Office states the duty to comply with personal data law and inspects the processor regularly.
+
+Article 7 — Procedure and method of destruction
+① The Office destroys personal data without delay once the retention period has passed.
+② Paper documents are shredded or incinerated, and electronic files are deleted in a way that cannot be recovered.
+
+Article 8 — Rights of data subjects and how to exercise them
+① A data subject may at any time ask the Office to read, correct, delete or stop processing their personal data.
+② The rights may be exercised in writing, by telephone or by e-mail, and the Office acts without delay.
+
+Article 9 — Safeguards for personal data
+The Office takes the following measures to keep personal data safe.
+1. Managerial measures: establishing and running an internal management plan, keeping the staff who handle personal data to a minimum and training them
+2. Technical measures: managing access rights to the processing system, installing an access control system, encrypting personal data
+3. Physical measures: controlling entry to the computer room and the records store
+
+Article 10 — Video information processing devices
+The Office installs and operates CCTV at the building entrances and in the reading room, and keeps the recordings for 30 days before destroying them.
+
+Article 11 — Automatic collection devices and refusal
+The Office uses cookies to provide services suited to each user. A user may refuse the storage of cookies in the browser settings.
+
+Article 12 — Privacy officer
+The Office designates a privacy officer who oversees the work of processing personal data.
+- Privacy officer: Kim Hanbit, Head of Records Management
+- Contact: 02-000-0000, privacy@hanbit.example.kr
+
+Article 13 — Complaints and remedies for rights infringements
+A user may ask the department in charge about processing, file a complaint or seek redress for damage. The Office replies within 10 days of receipt.
+
+Article 14 — Changes to this policy
+This policy applies from 1 March 2025. When content is added, deleted or amended, it is announced on the website 7 days before it takes effect.

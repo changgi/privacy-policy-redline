@@ -137,9 +137,30 @@
 "확인 필요 — 해당하지 않으면 사유를 적습니다": "Needs review — if it does not apply, state the reason",
 "📄 PDF 일괄 분석 ↗": "📄 PDF batch analysis ↗",
 "🔗 이어서": "🔗 Continue",
-"🛡️ aic 무결성 검사 ↗": "🛡️ Integrity check with aic ↗"
+"🛡️ aic 무결성 검사 ↗": "🛡️ Integrity check with aic ↗",
+"인쇄·PDF용 한 파일": "one file for print / PDF",
+"엑셀에서 이어 작업": "carry on in Excel",
+"요약 + 조문별 변경": "summary + changes by article",
+"다른 시스템으로 이관": "hand over to another system",
+"개정 전 개인정보 처리방침 전문을 붙여넣으세요. 제1조 목적 이 방침은 …": "Paste the full current policy here. Article 1 — Purpose. This policy …",
+"개정 후 개인정보 처리방침 전문을 붙여넣으세요. 제1조 목적 이 방침은 …": "Paste the full revised policy here. Article 1 — Purpose. This policy …",
+"조문·문구 검색": "search articles and wording",
+"대조 결과 예시": "Example redline",
+"조문 필터": "Article filters",
+"바닥글 링크": "Footer links",
+"전체 조문": "Articles",
+"글자 수": "characters",
+"새로 생긴 조문": "articles added",
+"사라진 조문": "articles removed",
+"· 신설": "· added",
+"· 삭제": "· removed",
+"전·후 모두 기재": "in both",
+"개정 후 신설": "new in the revision",
+"조건부 항목 — 해당 시 기재": "conditional — where applicable",
+"개정 전에만 있었음": "only in the current policy"
 };
-  var RULES = [["제(\\d+)조의(\\d+)", "g", "Art. $1($2)"], ["제(\\d+)조", "g", "Art. $1"], ["제(\\d+)장", "g", "Chapter $1"], ["제(\\d+)절", "g", "Section $1"], ["변경 (\\d+)", "g", "changed $1"], ["신설 (\\d+)", "g", "added $1"], ["삭제 (\\d+)", "g", "removed $1"], ["동일 (\\d+)", "g", "same $1"], ["문장 (\\d+)건", "g", "$1 sentences"]];
+  var RULES = [["제(\\d+)조의(\\d+)", "g", "Art. $1($2)"], ["제(\\d+)조", "g", "Art. $1"], ["제(\\d+)장", "g", "Chapter $1"], ["제(\\d+)절", "g", "Section $1"], ["변경 (\\d+)", "g", "changed $1"], ["신설 (\\d+)", "g", "added $1"], ["삭제 (\\d+)", "g", "removed $1"], ["동일 (\\d+)", "g", "same $1"], ["문장 (\\d+)건", "g", "$1 sentences"], ["^([\\d,]+)자$", "g", "$1 chars"], ["^조문 (\\d+)개를 대조했습니다\\. 바뀐 조문 (\\d+)개\\.$", "g", "Compared $1 articles. $2 changed."], ["^(\\d+) sentences 대조$", "g", "$1 sentences compared"],
+  ["개인정보의 처리 목적", "g", "Purpose of processing"], ["처리하는 개인정보의 항목", "g", "Items of personal data processed"], ["처리 및 보유 기간", "g", "Processing and retention period"], ["개인정보의 제3자 제공", "g", "Provision to third parties"], ["개인정보 처리의 위탁", "g", "Outsourcing of processing"], ["개인정보의 파기 절차·방법·기간", "g", "Destruction procedure, method and period"], ["정보주체의 권리·의무 및 행사 방법", "g", "Data-subject rights and how to exercise them"], ["개인정보 보호책임자", "g", "Privacy officer"], ["개인정보의 안전성 확보조치", "g", "Safeguards for personal data"], ["자동 수집 장치\\(쿠키\\) 설치·운영 및 거부", "g", "Automatic collection devices (cookies) and how to refuse them"], ["고충처리 및 권익침해 구제방법", "g", "Complaints and remedies for rights infringements"], ["처리방침의 변경 및 고지", "g", "Changes to the policy and notice of them"], ["가명정보 처리 \\(해당 시\\)", "g", "Pseudonymised data (where applicable)"], ["개인정보의 국외 이전 \\(해당 시\\)", "g", "Transfers abroad (where applicable)"], ["영상정보처리기기 운영·관리 \\(해당 시\\)", "g", "CCTV operation and management (where applicable)"],["^\\(현행과 같음 · (\\d+)문장\\)$", "g", "(same as current · $1 sentences)"], ["^법정 기재사항 (\\d+)개가 개정 후 문서에서 확인되지 않습니다: (.+)$", "g", "$1 statutory disclosures are not found in the revised document: $2"], ["^개정 전에는 있던 기재사항 (\\d+)개가 사라졌습니다: (.+)$", "g", "$1 disclosure(s) in the current policy have disappeared: $2"]];
   var TITLE_EN = "Redline — privacy policy before-and-after comparison";
   var META_EN = {"description": "Paste the current and revised privacy policies and Redline pairs the articles, compares them sentence by sentence and builds a redline table. Checks the 15 statutory disclosures and exports HTML, CSV and MD. Everything runs in the browser.", "og:title": "Redline — two drafts overlaid, only the changed sentences kept", "og:description": "Article alignment · sentence comparison · statutory disclosure checks · a printable redline. Documents are never sent to a server.", "twitter:title": "Redline — privacy policy comparison", "twitter:description": "Paste the current and revised policies and Redline pairs articles and sentences into a redline table, including the 15 statutory disclosure checks."};
   var SITE_CSS = "";
@@ -378,7 +399,7 @@
     box.className = 'ls';
     box.setAttribute('data-ink', ds.ink || 'dark');
     box.setAttribute('role', 'group');
-    box.setAttribute('aria-label', 'Language / 언어');
+    box.setAttribute('aria-label', isEN ? 'Language' : 'Language / 언어');
     box.innerHTML =
       '<span class="ls-d">' +
       '<a href="' + esc(hrefFor('ko')) + '" lang="ko" hreflang="ko"' + (isEN ? '' : ' aria-current="true"') + '>KO</a>' +
@@ -386,7 +407,7 @@
       '<a href="' + esc(hrefFor('en')) + '" lang="en" hreflang="en"' + (isEN ? ' aria-current="true"' : '') + '>EN</a>' +
       '</span>' +
       '<a class="ls-m" href="' + esc(hrefFor(isEN ? 'ko' : 'en')) + '" lang="' + (isEN ? 'ko' : 'en') + '"' +
-      ' hreflang="' + (isEN ? 'ko' : 'en') + '" aria-label="' + (isEN ? '한국어로 보기' : 'View in English') + '">' +
+      ' hreflang="' + (isEN ? 'ko' : 'en') + '" aria-label="' + (isEN ? 'View in Korean' : 'View in English') + '">' +
       (isEN ? 'KO' : 'EN') + '</a>';
 
     var host = null;

@@ -59,6 +59,10 @@ export function normalizeText(raw) {
     .map((line) => line.replace(/[ \t\f\v]+/g, ' ').replace(/^ +| +$/g, ''))
     .join('\n');
   s = s.replace(/\n{3,}/g, '\n\n');
+  /* 영문판 문서: 「Article 12 — Privacy officer」를 같은 조문 표기로 옮긴다.
+     파서·대조·내보내기가 한 벌로 동작하도록. */
+  s = s.replace(/^[ \t]*Article[ \t]+(\d+)(?:[ \t]*[-–—.:][ \t]*|[ \t]+)(.*)$/gim,
+                (m, n, rest) => `제${n}조 ${rest}`);
   return s.trim();
 }
 
@@ -587,20 +591,20 @@ function buildSummary(rows, oldDoc, newDoc) {
 /* ── 필수 기재사항 점검 (개인정보 보호법 시행령 제31조 취지) ─────────────── */
 
 export const COMPLIANCE_ITEMS = [
-  { id: 'purpose', label: '개인정보의 처리 목적', re: /처리\s*목적|이용\s*목적|수집\s*[·,]?\s*이용\s*목적/, required: true },
-  { id: 'items', label: '처리하는 개인정보의 항목', re: /(처리|수집)(하는|한)?\s*(개인)?정보(의)?\s*항목|수집\s*항목|처리\s*항목/, required: true },
-  { id: 'period', label: '처리 및 보유 기간', re: /보유\s*기간|보유\s*[·,]?\s*이용\s*기간|처리\s*및\s*보유/, required: true },
-  { id: 'third', label: '개인정보의 제3자 제공', re: /제\s*3\s*자\s*제공|제삼자\s*제공/, required: true },
-  { id: 'entrust', label: '개인정보 처리의 위탁', re: /위탁/, required: true },
-  { id: 'destroy', label: '개인정보의 파기 절차·방법·기간', re: /파기/, required: true },
-  { id: 'rights', label: '정보주체의 권리·의무 및 행사 방법', re: /정보주체.{0,30}권리|권리.{0,20}행사|열람.{0,20}(정정|삭제)/, required: true },
-  { id: 'officer', label: '개인정보 보호책임자', re: /보호\s*책임자/, required: true },
-  { id: 'safety', label: '개인정보의 안전성 확보조치', re: /안전성\s*확보\s*조치|안전성\s*확보를\s*위(하|해)/, required: true },
+  { id: 'purpose', label: '개인정보의 처리 목적', re: /처리\s*목적|이용\s*목적|수집\s*[·,]?\s*이용\s*목적|purpose of (processing|use)/i, required: true },
+  { id: 'items', label: '처리하는 개인정보의 항목', re: /(처리|수집)(하는|한)?\s*(개인)?정보(의)?\s*항목|수집\s*항목|처리\s*항목|items of personal data|personal data (that is )?collected/i, required: true },
+  { id: 'period', label: '처리 및 보유 기간', re: /보유\s*기간|보유\s*[·,]?\s*이용\s*기간|처리\s*및\s*보유|retention period|processing and retention/i, required: true },
+  { id: 'third', label: '개인정보의 제3자 제공', re: /제\s*3\s*자\s*제공|제삼자\s*제공|third part(y|ies)/i, required: true },
+  { id: 'entrust', label: '개인정보 처리의 위탁', re: /위탁|outsourc|processor/i, required: true },
+  { id: 'destroy', label: '개인정보의 파기 절차·방법·기간', re: /파기|destruction|destroyed|erasure/i, required: true },
+  { id: 'rights', label: '정보주체의 권리·의무 및 행사 방법', re: /정보주체.{0,30}권리|권리.{0,20}행사|열람.{0,20}(정정|삭제)|rights of (a )?data subject|exercise (their|the) rights/i, required: true },
+  { id: 'officer', label: '개인정보 보호책임자', re: /보호\s*책임자|privacy officer|data protection officer/i, required: true },
+  { id: 'safety', label: '개인정보의 안전성 확보조치', re: /안전성\s*확보\s*조치|안전성\s*확보를\s*위(하|해)|safeguards for personal data|security measures/i, required: true },
   { id: 'cookie', label: '자동 수집 장치(쿠키) 설치·운영 및 거부', re: /자동\s*수집\s*장치|쿠키|cookie/i, required: true },
-  { id: 'grievance', label: '고충처리 및 권익침해 구제방법', re: /고충\s*처리|권익\s*침해\s*구제|침해\s*구제/, required: true },
-  { id: 'notice', label: '처리방침의 변경 및 고지', re: /처리\s*방침.{0,12}변경|변경\s*(사항)?\s*공지|개정/, required: true },
-  { id: 'pseudonym', label: '가명정보 처리 (해당 시)', re: /가명\s*정보/, required: false },
-  { id: 'overseas', label: '개인정보의 국외 이전 (해당 시)', re: /국외\s*(이전|제3자\s*제공|보관)/, required: false },
+  { id: 'grievance', label: '고충처리 및 권익침해 구제방법', re: /고충\s*처리|권익\s*침해\s*구제|침해\s*구제|complaints? and remedies|redress/i, required: true },
+  { id: 'notice', label: '처리방침의 변경 및 고지', re: /처리\s*방침.{0,12}변경|변경\s*(사항)?\s*공지|개정|changes to this policy/i, required: true },
+  { id: 'pseudonym', label: '가명정보 처리 (해당 시)', re: /가명\s*정보|pseudonym/i, required: false },
+  { id: 'overseas', label: '개인정보의 국외 이전 (해당 시)', re: /국외\s*(이전|제3자\s*제공|보관)|transfer(red)? abroad|overseas transfer/i, required: false },
   { id: 'cctv', label: '영상정보처리기기 운영·관리 (해당 시)', re: /영상\s*정보\s*처리\s*기기|CCTV/i, required: false },
 ];
 

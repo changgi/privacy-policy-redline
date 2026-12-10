@@ -74,16 +74,27 @@ function setStatus(text) {
   el.status.textContent = text;
 }
 
+const EN = (() => {
+  try {
+    const d = document.documentElement;
+    return (d.getAttribute('data-lang') || d.lang || 'ko') === 'en';
+  } catch (e) { return false; }
+})();
+
 async function loadSample() {
   try {
+    const oldPath = EN ? 'data/sample-old-en.txt' : 'data/sample-old.txt';
+    const newPath = EN ? 'data/sample-new-en.txt' : 'data/sample-new.txt';
     const [oldRes, newRes] = await Promise.all([
-      fetch('data/sample-old.txt', { cache: 'no-store' }),
-      fetch('data/sample-new.txt', { cache: 'no-store' }),
+      fetch(oldPath, { cache: 'no-store' }),
+      fetch(newPath, { cache: 'no-store' }),
     ]);
     if (!oldRes.ok || !newRes.ok) throw new Error('sample');
     el.oldText.value = await oldRes.text();
     el.newText.value = await newRes.text();
-    state.labels = { old: '한빛시 기록원 방침 v1.0', new: '한빛시 기록원 방침 v2.0' };
+    state.labels = EN
+      ? { old: 'Hanbit Records Office policy v1.0', new: 'Hanbit Records Office policy v2.0' }
+      : { old: '한빛시 기록원 방침 v1.0', new: '한빛시 기록원 방침 v2.0' };
     countText();
     setStatus('샘플 두 판을 불러왔습니다. 「대조표 만들기」를 누르세요.');
     el.oldText.focus();

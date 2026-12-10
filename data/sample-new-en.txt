@@ -1,0 +1,75 @@
+Hanbit City Records Office — Privacy Policy (v2.0 · in force 1 January 2026)
+
+Hanbit City Records Office (the "Office") establishes and publishes this privacy policy under the Personal Information Protection Act so that it protects the personal data of users and deals promptly with complaints about it. This policy is a full revision of the previous policy, and the revision was announced in advance under Article 14.
+
+Article 1 — Purpose
+This policy sets out how and in what order the Office processes personal data in providing its record reading, training, material lending and online content services.
+
+Article 2 — Purpose of processing
+The Office processes personal data for the purposes below. Data processed is not used for any other purpose, and where the purpose changes, separate consent is obtained.
+① Receiving record reading applications and verifying identity
+② Running training courses and managing completion, and surveying training satisfaction
+③ Managing material lending and returns, and overdue notices
+④ Answering civil complaints and grievances
+⑤ Improving the service by analysing how online content is used
+
+Article 3 — Items of personal data processed
+① For a reading application the Office collects name, date of birth, mobile number and a copy of an identity document.
+② For a training application it collects name, organisation, position, e-mail address and mobile number.
+③ Access logs, access IPs, browser information and the time of a visit may be generated and collected automatically while the service is used.
+④ When online content is used, the usage record and search terms may be collected.
+
+Article 4 — Processing and retention period
+① The Office processes and retains personal data within the period required by law or consented to when it is collected.
+② Reading application records are kept for 5 years from the date of receipt and destroyed without delay once that period has passed.
+③ Training completion records are kept for 5 years.
+④ Online content usage records are kept for 1 year.
+
+Article 5 — Provision to third parties
+As a rule the Office does not provide personal data to third parties, except in any of the following cases.
+① Where the data subject has given prior consent
+② Where provision is required by a special provision of law
+③ Where the result of training completion is provided to the organisation a user belongs to, in order to link it with that organisation's personnel records
+
+Article 6 — Outsourcing of processing
+The Office outsources the processing work below in order to provide its services smoothly.
+① Processor: Hanbit Information Systems Co. / Work: operation and maintenance of the records management system, operation of cloud infrastructure
+② Processor: Nuris Co. / Work: running the training application website
+③ Processor: Dataon Co. / Work: training satisfaction surveys and statistical analysis
+When it concludes an outsourcing contract the Office states the duty to comply with personal data law, inspects the processor at least once a year, and publishes any change in the work outsourced or in the processor on its website.
+
+Article 7 — Procedure and method of destruction
+① The Office destroys personal data without delay once the retention period has passed.
+② Paper documents are shredded or incinerated, and electronic files are deleted in a way that cannot be recovered.
+③ The destruction is confirmed by the privacy officer and kept as a record.
+
+Article 8 — Rights of data subjects and how to exercise them
+① A data subject may at any time ask the Office to read, correct, delete or stop processing their personal data.
+② The rights may be exercised in writing, by telephone, by e-mail or through the website, and the Office acts within 10 days and notifies the result.
+③ Where personal data of a child under the age of 14 is processed, the consent of the legal representative is obtained.
+
+Article 9 — Safeguards for personal data
+The Office takes the following measures to keep personal data safe.
+1. Managerial measures: establishing and running an internal management plan, keeping the staff who handle personal data to a minimum and training them regularly, and running a dedicated team
+2. Technical measures: managing access rights to the processing system, installing an access control system, encrypting personal data, keeping and inspecting access logs, installing and updating security software
+3. Physical measures: controlling entry to the computer room and the records store, and controlling the taking in and out of auxiliary storage media
+
+Article 10 — Pseudonymised data
+① The Office may process pseudonymised data under Article 28-2 of the Personal Information Protection Act in order to compile statistics, carry out scientific research and preserve records in the public interest.
+② Pseudonymised data is processed so that no particular individual can be identified, and the pseudonymised data and any additional information are kept separately.
+③ The purpose, items and retention period of pseudonymised data are set in the internal management plan.
+
+Article 11 — Automatic collection devices and refusal
+The Office uses cookies to provide services suited to each user. A user may refuse the storage of cookies in the browser settings.
+
+Article 12 — Privacy officer
+The Office designates a privacy officer who oversees the work of processing personal data.
+- Privacy officer: Park Seoro, Head of Records Management
+- Contact: 02-000-0000, privacy@hanbit.example.kr
+- Privacy manager: Lee Haneul, Records Information Team, 02-000-0001
+
+Article 13 — Complaints and remedies for rights infringements
+A user may ask the department in charge about processing, file a complaint or seek redress for damage. The Office replies within 10 days of receipt.
+
+Article 14 — Changes to this policy
+This policy applies from 1 January 2026. When content is added, deleted or amended, it is announced on the website 7 days before it takes effect, and an important change is announced 30 days before.
